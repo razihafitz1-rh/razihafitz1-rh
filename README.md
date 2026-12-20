@@ -1,4 +1,4 @@
-# Hi, saya Razi!
+# Razi Hafitz
 
 ### Full Stack Developer Junior
 
