@@ -7,3 +7,9 @@
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=razihafitz1-rh&theme=tokyonight&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=razihafitz1-rh&layout=compact&theme=tokyonight&hide_border=true)
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="github-snake.svg" />
+  <img alt="github-snake" src="github-snake.svg" />
+</picture>
