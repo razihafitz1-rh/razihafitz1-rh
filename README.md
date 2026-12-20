@@ -13,3 +13,9 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/razihafitz1-rh/razihafitz1-rh/output/github-snake.svg?v=2" />
   <img alt="Animasi ular dari kontribusi GitHub" src="https://raw.githubusercontent.com/razihafitz1-rh/razihafitz1-rh/output/github-snake.svg?v=2" />
 </picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/razihafitz1-rh/razihafitz1-rh/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/razihafitz1-rh/razihafitz1-rh/output/pacman-contribution-graph.svg" />
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/razihafitz1-rh/razihafitz1-rh/output/pacman-contribution-graph.svg" />
+</picture>

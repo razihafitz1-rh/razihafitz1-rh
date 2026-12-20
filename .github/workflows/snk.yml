@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Generate contribution snake and Pac-Man
 
 on:
   schedule:
@@ -11,7 +11,7 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
 
     steps:
       - name: Checkout repository
@@ -24,6 +24,12 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
+
+      - name: Generate Pac-Man contribution graph
+        uses: abozanona/pacman-contribution-graph@main
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          games: 'pacman'
 
       - name: Publish SVGs to output branch
         uses: JamesIves/github-pages-deploy-action@v4
