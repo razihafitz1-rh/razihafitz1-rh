@@ -9,7 +9,7 @@
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=razihafitz1-rh&layout=compact&theme=tokyonight&hide_border=true)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="github-snake.svg" />
-  <img alt="github-snake" src="github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/razihafitz1-rh/razihafitz1-rh/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/razihafitz1-rh/razihafitz1-rh/output/github-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/razihafitz1-rh/razihafitz1-rh/output/github-snake.svg" />
 </picture>
