@@ -1,11 +1,4 @@
-<h1 align="center">Halo, saya Razi Hafitz 👋</h1>
-<p align="center">Junior Full-Stack Developer · Balikpapan, Indonesia</p>
 
-## Tentang Saya
-
-Saya tertarik membangun aplikasi web dari sisi frontend hingga backend.
-
-## Statistik GitHub
 
 <p align="center">
   <a href="https://github.com/razihafitz1-rh">
