@@ -3,8 +3,6 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=razihafitz1-rh&theme=tokyonight&hide_border=true" alt="GitHub streak Razi" />
 </p>
 
-## Aktivitas Kontribusi
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/razihafitz1-rh/razihafitz1-rh/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/razihafitz1-rh/razihafitz1-rh/output/github-snake.svg" />
