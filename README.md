@@ -1,9 +1,4 @@
 
-  <a href="https://github.com/razihafitz1-rh">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=razihafitz1-rh&layout=compact&theme=tokyonight&hide_border=true" alt="Bahasa pemrograman teratas Razi" />
-  </a>
-</p>
-
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=razihafitz1-rh&theme=tokyonight&hide_border=true" alt="GitHub streak Razi" />
 </p>
